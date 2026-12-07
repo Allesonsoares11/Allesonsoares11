@@ -5,8 +5,8 @@
   <p>Sistemas sob medida • Integrações • Automação com IA</p>
 
   <p>
-    <a href="https://allesonsoares11.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-allesonsoares11.github.io-1A56B8?style=flat-square&logo=githubpages&logoColor=white" /></a>
-    <a href="https://www.linkedin.com/in/alleson-soares"><img src="https://img.shields.io/badge/LinkedIn-alleson--soares-0077B5?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8%2BPC9zdmc%2B" /></a>
+    <a href="https://allesonsoares11.github.io"><img src="assets/portfolio.svg" /></a>
+    <a href="https://www.linkedin.com/in/alleson-soares"><img src="assets/linkedin.svg" /></a>
   </p>
 
 </div>
@@ -71,7 +71,7 @@ Outros projetos (CRM, vendas pelo WhatsApp e conciliação financeira) estão no
 ## Contato
 
 <div align="center">
-  <a href="mailto:allesonsoares11@gmail.com"><img src="https://img.shields.io/badge/Email-allesonsoares11%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/alleson-soares"><img src="https://img.shields.io/badge/LinkedIn-Alleson_Soares-0077B5?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8%2BPC9zdmc%2B" /></a>
-  <a href="https://allesonsoares11.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Site-1A56B8?style=flat-square&logo=githubpages&logoColor=white" /></a>
+  <a href="mailto:allesonsoares11@gmail.com"><img src="assets/email.svg" /></a>
+  <a href="https://www.linkedin.com/in/alleson-soares"><img src="assets/linkedin-curto.svg" /></a>
+  <a href="https://allesonsoares11.github.io"><img src="assets/portfolio-curto.svg" /></a>
 </div>
