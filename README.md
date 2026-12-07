@@ -6,7 +6,7 @@
 
   <p>
     <a href="https://allesonsoares11.github.io"><img src="https://img.shields.io/badge/Portfólio-allesonsoares11.github.io-1A56B8?style=flat-square" /></a>
-    <a href="https://www.linkedin.com/in/allesonsoares"><img src="https://img.shields.io/badge/LinkedIn-allesonsoares-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
+    <a href="https://www.linkedin.com/in/alleson-soares"><img src="https://img.shields.io/badge/LinkedIn-alleson--soares-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
   </p>
 
 </div>
@@ -60,9 +60,9 @@ Outros projetos (CRM, vendas pelo WhatsApp e conciliação financeira) estão no
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Allesonsoares11/Allesonsoares11/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Allesonsoares11/Allesonsoares11/output/github-snake.svg">
-    <img alt="Gráfico de contribuições" src="https://raw.githubusercontent.com/Allesonsoares11/Allesonsoares11/output/github-snake.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Allesonsoares11/Allesonsoares11/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Allesonsoares11/Allesonsoares11/output/pacman-contribution-graph.svg">
+    <img alt="Gráfico de contribuições" src="https://raw.githubusercontent.com/Allesonsoares11/Allesonsoares11/output/pacman-contribution-graph.svg" width="100%" />
   </picture>
 </div>
 
@@ -72,6 +72,6 @@ Outros projetos (CRM, vendas pelo WhatsApp e conciliação financeira) estão no
 
 <div align="center">
   <a href="mailto:allesonsoares11@gmail.com"><img src="https://img.shields.io/badge/Email-allesonsoares11%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/allesonsoares"><img src="https://img.shields.io/badge/LinkedIn-Alleson_Soares-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/alleson-soares"><img src="https://img.shields.io/badge/LinkedIn-Alleson_Soares-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="https://allesonsoares11.github.io"><img src="https://img.shields.io/badge/Portfólio-Site-1A56B8?style=flat-square" /></a>
 </div>
