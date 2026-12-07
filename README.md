@@ -1,41 +1,77 @@
-### Olá, sou o João Alleson
+<div align="center">
 
-Desenvolvedor full-stack e líder técnico. Há 5 anos transformo processos manuais em sistemas que rodam
-sozinhos: cobrança, vendas pelo WhatsApp, CRM, financeiro e atendimento, sempre em produção e para
-empresas reais.
+  <img src="https://readme-typing-svg.herokuapp.com/?color=1A56B8&size=30&center=true&vCenter=true&width=800&height=60&lines=Alleson+Soares;Desenvolvedor+Full+Stack+%7C+Tech+Lead;TypeScript+%7C+Node.js+%7C+Next.js+%7C+PostgreSQL" alt="Alleson Soares" />
 
-- Como Head de Tecnologia, liderei um time de 8 pessoas e construí uma esteira de cobrança que movimenta
-  em média **R$ 250 mil/mês**, com **40% menos inadimplência**.
-- Trabalho do mapeamento do processo ao deploy: banco de dados, integrações, agentes de IA e infraestrutura.
-- Cursando Gestão da Tecnologia da Informação na Unifor. Fortaleza/CE, aberto a vagas remotas.
+  <p>Sistemas sob medida • Integrações • Automação com IA</p>
 
-**Portfólio com os projetos em produção:** https://allesonsoares11.github.io
+  <p>
+    <a href="https://allesonsoares11.github.io"><img src="https://img.shields.io/badge/Portfólio-allesonsoares11.github.io-1A56B8?style=flat-square" /></a>
+    <a href="https://www.linkedin.com/in/allesonsoares"><img src="https://img.shields.io/badge/LinkedIn-allesonsoares-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  </p>
 
-#### Projetos
+</div>
 
-| Projeto | O que faz | Stack |
-|---|---|---|
-| [**Estética**](https://github.com/Allesonsoares11/estetica) *(código aberto)* | Gestão para clínicas de estética com o lucro real de cada atendimento. RLS no Postgres, custos congelados por trigger, 148 testes + pgTAP | Next.js 16, PostgreSQL 17, Kysely |
-| [Esteira de cobrança](https://allesonsoares11.github.io/#cobranca) | 4 jornadas automatizadas (boas-vindas, cobrança, renovação, trocas) com 14 filas idempotentes e assistente de IA | NestJS, BullMQ, Redis, Docker Swarm |
-| [CRM de proteção veicular](https://allesonsoares11.github.io/#crm) | Lead → cotação → vistoria por vídeo → contrato assinado → aprovação. ~980 testes, OCR local, 2 réplicas | Next.js 16, Prisma, pg-boss, OpenTelemetry |
-| [Vendas pelo WhatsApp](https://allesonsoares11.github.io/#whatsapp) | Funil, estoque, catálogo e campanhas integrados ao WhatsApp e ao Chatwoot | Next.js 16, Prisma, BullMQ |
-| [Conciliação financeira](https://allesonsoares11.github.io/#financeiro) | Repasses por OCR, extrato OFX, conciliação automática e DRE | Node.js, Express, SQLite |
+---
 
-#### Ferramentas do dia a dia
+## Sobre
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=fff)
-![Next.js](https://img.shields.io/badge/Next.js-000?logo=nextdotjs)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=fff)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=fff)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=fff)
-![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=fff)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=fff)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=fff)
+Desenvolvedor full stack com 5 anos de experiência colocando sistemas em produção para empresas reais.
 
-#### Contato
+* **Liderança técnica:** fui **Head de Tecnologia** numa empresa de proteção veicular, liderando um time de 8 pessoas.
+* **Resultado:** criei a esteira de cobrança automatizada responsável por **R$ 250 mil/mês**, com **40% menos inadimplência**.
+* **Hoje:** desenvolvo sistemas sob medida (CRM, vendas pelo WhatsApp, financeiro) para pequenas e médias empresas.
+* **Formação:** Gestão da Tecnologia da Informação na **Unifor** (em curso).
 
-[LinkedIn](https://www.linkedin.com/in/allesonsoares) · allesonsoares11@gmail.com
+---
+
+## Tecnologias
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,nextjs,react,nestjs,python,tailwind&theme=dark" alt="Linguagens e frameworks" />
+  <br /><br />
+  <img src="https://skillicons.dev/icons?i=postgres,prisma,redis,docker,githubactions,linux,git&theme=dark" alt="Banco de dados e infraestrutura" />
+</div>
+
+<br />
+
+> **Também trabalho com:** WhatsApp Cloud API, Chatwoot, n8n, agentes de IA com LLM, Metabase e Power BI.
+
+---
+
+## Projetos em destaque
+
+### Esteira de cobrança automatizada
+
+* **Desafio:** a cobrança de milhares de associados era feita à mão, boleto a boleto.
+* **Solução:** rotinas automáticas de cobrança, renovação e boas-vindas integradas ao ERP, com avisos por WhatsApp, SMS e e-mail.
+* **Impacto:** R$ 250 mil/mês cobrados pela esteira e 40% menos inadimplência.
+
+### [Gestão para clínicas de estética](https://github.com/Allesonsoares11/estetica) (código aberto)
+
+* **Desafio:** donas de clínica sabem quanto faturam, mas não quanto lucram em cada atendimento.
+* **Solução:** agenda, pacientes e financeiro que calcula o lucro real de cada atendimento.
+* **Tecnologias:** Next.js, TypeScript, PostgreSQL, testes automatizados e CI.
+
+Outros projetos (CRM, vendas pelo WhatsApp e conciliação financeira) estão no [portfólio](https://allesonsoares11.github.io).
+
+---
+
+## Atividade no GitHub
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Allesonsoares11/Allesonsoares11/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Allesonsoares11/Allesonsoares11/output/github-snake.svg">
+    <img alt="Gráfico de contribuições" src="https://raw.githubusercontent.com/Allesonsoares11/Allesonsoares11/output/github-snake.svg" width="100%" />
+  </picture>
+</div>
+
+---
+
+## Contato
+
+<div align="center">
+  <a href="mailto:allesonsoares11@gmail.com"><img src="https://img.shields.io/badge/Email-allesonsoares11%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/allesonsoares"><img src="https://img.shields.io/badge/LinkedIn-Alleson_Soares-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://allesonsoares11.github.io"><img src="https://img.shields.io/badge/Portfólio-Site-1A56B8?style=flat-square" /></a>
+</div>
